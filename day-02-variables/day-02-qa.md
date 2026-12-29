@@ -9,14 +9,18 @@ Type them yourself. Wrong answers you fix teach more than copied right ones.
 Why does `"5" + "5"` give `"55"` but `5 + 5` gives `10`?
 
 **Your answer:**
-
+first is a string enclosed with "" and second is a integer which gives numerical value
 
 ## Q2. type()
 What do `type("Login")`, `type(50)` and `type(84.0)` each print?
 In a QA report, which type would you store a pass percentage in, and why?
 
 **Your answer:**
+string
+integer
+float
 
+In report of QA we would pass float to get perfect accuracy
 
 ## Q3. input() trap
 This code crashes. Why? Fix it.
@@ -27,7 +31,12 @@ print(passed + 1)
 ```
 
 **Your answer:**
+input given as string and we are trying to add it which will not work
 
+passed = input("How many passed? ")
+print(passed)
+
+This will print what we passed in input
 
 ## Q4. f-strings
 Write code with `suite = "Payment"`, `total = 20`, `passed = 15` that prints:
@@ -35,7 +44,10 @@ Write code with `suite = "Payment"`, `total = 20`, `passed = 15` that prints:
 Use an f-string. Compute the failed count, don't type `5` in the string.
 
 **Your code:**
-
+suite = "Payment"
+total = 20
+passed = 15
+print(f"Payment: {passed}/{total} passed, {total-passed} failed")
 
 ## Q5. Reassigning variables
 What does this print, line by line? Why?
@@ -47,7 +59,7 @@ print(status)
 ```
 
 **Your answer:**
-
+it prints pass because it picks last status - which is pass
 
 ## Q6. Naming (stretch)
 Which of these are valid variable names, and which follow Python convention?
@@ -56,11 +68,15 @@ For each invalid one, say why.
 
 **Your answer:**
 
+pass_count, passCount, PASS_COUNT - all these are valid variable names - all 3 of these follow python convention
+
+2nd_test -> Starts with numbers which is not a proper way to create a variable
+class -> it's a predefined one and should not be used
 
 ---
 
 ## End-of-day report
-- Minutes studied: ___ / 60
-- Instagram + YouTube minutes: ___ / 30
-- Q&A done: ___ / 6
-- Git commits: ___
+- Minutes studied: 30 / 60
+- Instagram + YouTube minutes: 45 / 30
+- Q&A done: 6 / 6
+- Git commits: commited
