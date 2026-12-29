@@ -16,7 +16,7 @@ What do `type("Login")`, `type(50)` and `type(84.0)` each print?
 In a QA report, which type would you store a pass percentage in, and why?
 
 **Your answer:**
-string
+str
 integer
 float
 
@@ -33,10 +33,10 @@ print(passed + 1)
 **Your answer:**
 input given as string and we are trying to add it which will not work
 
-passed = input("How many passed? ")
+passed = int(input("How many passed? "))
 print(passed)
 
-This will print what we passed in input
+This will print what we passed in input in integer
 
 ## Q4. f-strings
 Write code with `suite = "Payment"`, `total = 20`, `passed = 15` that prints:
@@ -47,7 +47,7 @@ Use an f-string. Compute the failed count, don't type `5` in the string.
 suite = "Payment"
 total = 20
 passed = 15
-print(f"Payment: {passed}/{total} passed, {total-passed} failed")
+print(f"{suite}: {passed}/{total} passed, {total-passed} failed")
 
 ## Q5. Reassigning variables
 What does this print, line by line? Why?
@@ -68,10 +68,12 @@ For each invalid one, say why.
 
 **Your answer:**
 
-pass_count, passCount, PASS_COUNT - all these are valid variable names - all 3 of these follow python convention
+pass_count - This is valid variable names - all 3 of these follow python convention
 
 2nd_test -> Starts with numbers which is not a proper way to create a variable
 class -> it's a predefined one and should not be used
+PASS_COUNT -> for marking constant and not come under standard variable declerations
+passCount -> snakecase is not provided so does not follow python procedures
 
 ---
 
