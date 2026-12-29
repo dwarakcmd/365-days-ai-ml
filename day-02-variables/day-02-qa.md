@@ -34,7 +34,7 @@ print(passed + 1)
 input given as string and we are trying to add it which will not work
 
 passed = int(input("How many passed? "))
-print(passed)
+print(passed+1)
 
 This will print what we passed in input in integer
 
