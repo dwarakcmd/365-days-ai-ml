@@ -16,9 +16,9 @@ What do `type("Login")`, `type(50)` and `type(84.0)` each print?
 In a QA report, which type would you store a pass percentage in, and why?
 
 **Your answer:**
-str
-integer
-float
+<class 'str'>
+<class 'int'>
+<class 'float'>
 
 In report of QA we would pass float to get perfect accuracy
 
