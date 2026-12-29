@@ -13,7 +13,9 @@ def report_line(suite, total, passed):
     Compute failed and pass_percent inside. Do not hard-code 8 or 84.0.
     """
     # TODO: failed = ... ; pass_percent = ... ; return f"..."
-    return ""
+    failed = total - passed
+    pass_percent = (passed/total)*100
+    return f"{suite}: {passed}/{total} passed ({pass_percent:.1f}%), {failed} failed"
 
 
 def type_names():
@@ -22,7 +24,10 @@ def type_names():
     Hint: type(suite).__name__
     """
     # TODO: create the three variables, return the tuple
-    return ()
+    suite = "Login"
+    total = 50
+    pass_percent = 84.0
+    return (type(suite).__name__, type(total).__name__,type(pass_percent).__name__)
 
 
 def passed_from_input(text):
@@ -31,7 +36,7 @@ def passed_from_input(text):
     forget int() and try "42" + 1? Write it in a comment below.
     """
     # TODO: return the converted value
-    return None
+    return int(text)
 
 
 def check(name, got, expected):
