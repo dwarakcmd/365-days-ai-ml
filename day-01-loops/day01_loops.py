@@ -10,21 +10,37 @@ type the loops, break them, fix them.
 def numbers_with_for():
     """Return a list [1, 2, ..., 10] built with a for loop."""
     # TODO: your for loop here
-    return []
+    numbers = []
+    for num in range(1,11):
+        numbers.append(num)
+    return numbers
 
 
 def numbers_with_while():
     """Return a list [1, 2, ..., 10] built with a while loop.
     Remember to increase your counter, or it never ends."""
     # TODO: your while loop here
-    return []
+    numbers = []
+    num=1
+    while num <=10:
+        numbers.append(num)
+        num+=1
+    return numbers
 
 
 def count_results(results):
     """Count PASS and FAIL in a list like ["PASS", "FAIL", "PASS"].
     Return a tuple: (pass_count, fail_count)."""
     # TODO: loop through results and count
-    return (0, 0)
+    pass_count = 0
+    fail_count = 0
+
+    for result in results:
+        if result == "PASS":
+            pass_count += 1
+        elif result == "FAIL":
+            fail_count+=1
+    return (pass_count, fail_count)
 
 
 def check(name, got, expected):
