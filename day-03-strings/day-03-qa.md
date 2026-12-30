@@ -9,16 +9,16 @@ Type them yourself. Wrong answers you fix teach more than copied right ones.
 What does `"Payment"[0]` give? What does `"Payment"[-1]` give? Why?
 
 **Your answer:**
-Payment[0] -> gives first number in the list
-Payment[-1] -> gives last number in the list
+Payment[0] -> gives first number in the string -> gives P as result
+Payment[-1] -> gives last number in the string -> gives t as result
 
 ## Q2. Slicing
 What does `"Payment"[0:3]` give? Why does it stop before index 3?
 What does `"Payment"[3:]` give?
 
 **Your answer:**
-Payment[0:3] -> gives from first number to 3rd number when started from 0 - basically 0,1,2 index value will be printed
-Payment[3:] -> starts from 3rd index and goes till end of the list
+Payment[0:3] -> gives from first number to 3rd number when started from 0 - basically 0,1,2 index value will be printed -> Pay will be printed
+Payment[3:] -> starts from 3rd index and goes till end of the list -> ment will be printed
 
 ## Q3. Strings are immutable
 This code crashes. Why? Fix it.
@@ -48,17 +48,29 @@ Expected final output: `login | payment | search`
 clean_name=[]
 text = "login, payment, search"
 #print(text.split("|"))
+#print(" | ".join(clean_name))
+
+names = text.split(",")
+
+for name in names:
+    clean_name.append(name.strip())
 print(" | ".join(clean_name))
+
 
 ## Q5. in operator
 What does `"FAIL" in "PASS FAIL PASS"` return, and what type is it?
 Write code that prints "Suite has failures" only if "FAIL" is in a log string.
 
 **Your answer:**
+# "FAIL" in "PASS FAIL PASS" returns True
+# Type is bool
 log = "PASS FAIL PASS"
-
-if "FAIL" in log:
+result = "FAIL" in log
+if result:
     print("Suite has failures")
+
+print(result)
+print(type(result))
 
 ## Q6. QA log cleaning (stretch)
 A log line is `"  [ERROR] payment timeout  "`. Write code to:
