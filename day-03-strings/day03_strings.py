@@ -12,7 +12,8 @@ def clean_status(text):
     Hint: .strip() and .upper()
     """
     # TODO: return the cleaned status
-    return ""
+    clean_strip = text.strip()
+    return clean_strip.upper()
 
 
 def count_failures(log):
@@ -21,7 +22,8 @@ def count_failures(log):
     Hint: .count()
     """
     # TODO: return the count
-    return 0
+    #logs = ["PASS FAIL PASS FAIL"]
+    return log.count("FAIL")
 
 
 def first_word(sentence):
@@ -30,7 +32,8 @@ def first_word(sentence):
     Hint: .split() gives a list of words.
     """
     # TODO: return the first word
-    return ""
+    words = sentence.split()
+    return words[0]
 
 
 def check(name, got, expected):
