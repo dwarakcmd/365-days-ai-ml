@@ -9,20 +9,36 @@ def grade(pass_percent):
     grade(84.0) -> "B"
     """
     # TODO: if/elif/else chain, highest first
-    return ""
+    if pass_percent >=90:
+        return "A"
+    elif pass_percent >=75:
+        return "B"
+    elif pass_percent >=50:
+        return "C"
+    else:
+        return "F"
 
 def can_release(failed, critical_failed):
     """Return True only if failed == 0 and critical_failed == 0.
     Use and. can_release(0, 0) -> True, can_release(2, 0) -> False
     """
     # TODO
+    if failed ==0 and critical_failed == 0:
+        return True
     return False
 
 def severity(status_code):
     """200 -> "OK", 404 -> "NOT FOUND", 500 -> "SERVER ERROR", else "OTHER".
     """
     # TODO
-    return ""
+    if status_code == 200:
+        return "OK"
+    elif status_code == 404:
+        return "NOT FOUND"
+    elif status_code == 500:
+        return "SERVER ERROR"
+    else:
+        return "OTHER"
 
 def check(name, got, expected):
     status = "PASS" if got == expected else "FAIL"
