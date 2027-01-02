@@ -36,7 +36,7 @@ else:
 ```
 
 **Your answer:**
-We should use "==" operator
+We should use "==" operator, in python = will lead to syntax error and prints nothing
 
 failed = 3
 if failed == 0:
