@@ -26,7 +26,10 @@ What is the difference between `remove(x)` and `pop(i)`? What does each one retu
 
 Answer:
 In a list if it finds the first matching word that will be removed in remove(x)
-In a list based on index the value will be removed and returns the rest of the list while printing -> this is pop(i)
+In a list based on index the value will be removed and returns the removed item while printing -> this is pop(i)
+
+missing value -> ValueError
+bad pop index -> index error
 
 ## Q4. Slicing
 
