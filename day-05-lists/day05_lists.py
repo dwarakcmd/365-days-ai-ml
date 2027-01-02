@@ -7,26 +7,34 @@ def update_failed(failed):
     """Append 'profile', remove 'search', sort the list, print its length,
     and return the updated list."""
     # TODO: append "profile" to failed
+    failed.append("profile")
     # TODO: remove "search" from failed
+    failed.remove("search")
     # TODO: sort failed
+    failed.sort()
     # TODO: print(len(failed))
+    print(len(failed))
     # TODO: return failed
-    return None
+    return failed
 
 
 def first_two(failed):
     """Return the first two items of failed, using a slice."""
     # TODO: return a slice of the first two items
-    return None
+    return failed[:2]
 
 
 def only_fails(results):
     """Bonus: loop over results and return a new list containing
     only the items equal to "FAIL"."""
     # TODO: start with an empty list
+    fails = []
     # TODO: loop over results and append each "FAIL"
+    for result in results:
+        if result == "FAIL":
+            fails.append(result)
     # TODO: return the new list
-    return None
+    return fails
 
 
 def check(name, got, expected):
