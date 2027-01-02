@@ -6,9 +6,11 @@
 def unique_browsers(browsers):
     """Return a set of the unique browsers, and print how many there are."""
     # TODO: convert browsers to a set
+    browsers = set(browsers)
     # TODO: print(len(...)) - expected 3 for the check below
+    print(len(browsers))
     # TODO: return the set
-    return None
+    return browsers
 
 
 def make_config():
@@ -18,9 +20,11 @@ def make_config():
     you run: config[0] = "prod"   (do not leave that line uncommented)
     """
     # TODO: create config = ("staging", 3, True)
+    config = ("staging",3,True)
     # TODO: return config
+    return config
     # TODO (comment): what error does config[0] = "prod" raise, and why?
-    return None
+    #config[0] -> returns type error because tuples cannot take assignments and are not editable
 
 
 def compare_suites(smoke, regression):
@@ -30,9 +34,11 @@ def compare_suites(smoke, regression):
     only_in_smoke = tests that are in smoke but NOT regression (difference)
     """
     # TODO: in_both = smoke & regression  (or smoke.intersection(regression))
+    in_both = smoke & regression or smoke.intersection(regression)
     # TODO: only_in_smoke = smoke - regression  (or smoke.difference(regression))
+    only_in_smoke = smoke - regression or smoke.difference(regression)
     # TODO: return (in_both, only_in_smoke)
-    return None
+    return (in_both, only_in_smoke)
 
 
 def check(name, got, expected):
