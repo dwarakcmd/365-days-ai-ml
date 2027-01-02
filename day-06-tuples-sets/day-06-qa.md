@@ -14,7 +14,7 @@ tup = ("UPI",200)
 tup[1] = 100 -> This will throw exception (type error)
 
 lis = ["UPI",200]
-list[1] = 100 -> This will go through as this is a list
+lis[1] = 100 -> This will go through as this is a list
 
 ## Q2. Tuple immutability
 
@@ -22,7 +22,7 @@ For `config = ("staging", 3, True)`, what happens when you run `config[0] = "pro
 
 Answer:
 Type error because of tuple
-let config be created as list like config = ["staging",3,True] or a new tuple prod_config = ["prod",3,True]
+let config be created as list like config = ["staging",3,True] or a new tuple prod_config = ("prod",3,True)
 
 ## Q3. Sets and duplicates
 
@@ -32,14 +32,13 @@ Answer:
 set -> it removes duplicate and have unique elements
 set does not preserve original order and does not allow indexing
 
+set = {'chrome','firefox','safari'}
+
 ## Q4. Membership with in
 
 How do you check whether `"safari"` is in a set called `browsers`? Why is a set a good choice for membership checks and for removing duplicates?
 
 Answer:
-
-convert the browsers set to a list and check whether safari is in there or not
-or we can use for loop to check whether safari in browsers: then return True
 
 "safari" in browsers returns True if safari exists, otherwise False. Sets are useful because they provide fast membership checks and automatically remove duplicates.
 
