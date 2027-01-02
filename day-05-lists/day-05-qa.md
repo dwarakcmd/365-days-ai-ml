@@ -25,7 +25,7 @@ extend would add each element individually in a list -> failed = ["login","payme
 What is the difference between `remove(x)` and `pop(i)`? What does each one return, and what happens if the value or index does not exist?
 
 Answer:
-In a list if it finds the first matching word that will be removed in remove(x)
+In a list if it finds the first matching word that will be removed in remove(x) -> This returns None
 In a list based on index the value will be removed and returns the removed item while printing -> this is pop(i)
 
 missing value -> ValueError
